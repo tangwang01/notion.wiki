@@ -4,7 +4,7 @@
 
 ### 数据库
 ##### Mysql
-###### * 环境安装
+###### * [环境安装](https://github.com/tangwang01/notion/wiki/Mysql-8%E7%89%88%E6%9C%AC%E5%AE%89%E8%A3%85)
 
 ##### Oracle
 ##### PostgreSql
