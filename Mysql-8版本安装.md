@@ -133,3 +133,47 @@ _如果在安装过程中遇到了缺少依赖的报错，我们可以通过添�
 
 `show create table mysql.user;`
 
+
+***
+相关命令如下：
+
+`CREATE USER 'root'@'%' IDENTIFIED BY 'root';`
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';`
+`FLUSH PRIVILEGES;`
+
+`UPDATE user SET authentication_string=PASSWORD('root') WHERE User='root';`
+`ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';`
+
+`CREATE USER 'myuser'@'%' IDENTIFIED BY 'myuser';  `
+
+`UPDATE user SET host='%' WHERE User='root';`
+
+
+`ALTER USER 'root'@'%' IDENTIFIED WITH mysql_native_password BY 'password'; `
+`FLUSH PRIVILEGES; `
+
+`alter user 'root'@'localhost' identified with caching_sha2_password by 'root';`
+
+`update user set authentication_string=""  where User='root';`
+
+
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root' WITH GRANT OPTION`
+
+
+`netstat -apn`
+
+`download`
+`wget https://downloads.mysql.com/archives/get/p/23/file/mysql-8.0.26-linux-glibc2.12-x86_64.tar.xz`
+`mysql-5.7.42-1.el7.x86_64.rpm-bundle.tar`
+
+`https://downloads.mysql.com/archives/get/p/23/file/mysql-8.0.25-1.el7.x86_64.rpm-bundle.tar`
+
+`set password = password("root");`
+`ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';`
+`update mysql.user set host='%' where user='root';`
+`flush privileges;`
+
+`sudo firewall-cmd --zone=public --add-port=3306/tcp --permanent`
+`sudo firewall-cmd --reload`
+
+`netstat -tunlp | grep 3306`
